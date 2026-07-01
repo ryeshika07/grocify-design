@@ -23,7 +23,8 @@ export default function LocationPermission() {
     padding: "30px",
     borderRadius: "20px",
     textAlign: "center",
-    boxShadow: "0 5px 20px rgba(0,0,0,0.1)"
+    boxShadow: "0 5px 20px rgba(0,0,0,0.1)",
+    color: 'red',
   }}>
     
     <div style={{fontSize:"70px"}}>📍</div>

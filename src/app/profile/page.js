@@ -45,6 +45,7 @@ export default function ProfilePage() {
           padding: "30px",
           borderRadius: "20px",
           textAlign: "center",
+          color: "black",
         }}
       >
         <div style={{ fontSize: "70px" }}>👤</div>
@@ -60,6 +61,7 @@ export default function ProfilePage() {
           marginTop: "20px",
           borderRadius: "15px",
           padding: "20px",
+          color: "black",
         }}
       >
         <h3>Personal Information</h3>

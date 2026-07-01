@@ -105,6 +105,7 @@ export default function VerifyOTPPage() {
             textAlign: "center",
             color: "#00C853",
             marginBottom: "10px",
+    
           }}
         >
           Verify OTP
@@ -149,10 +150,11 @@ export default function VerifyOTPPage() {
           style={{
             width: "100%",
             padding: "14px",
-            border: "1px solid #ddd",
+            border: "1px solid black",
             borderRadius: "10px",
             marginBottom: "15px",
             boxSizing: "border-box",
+            color:'black'
           }}
         />
 

@@ -77,6 +77,7 @@ export default function CartPage() {
           style={{
             textAlign: "center",
             marginTop: "80px",
+            color: 'black',
           }}
         >
           <h2>Your cart is empty 😔</h2>

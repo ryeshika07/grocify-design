@@ -36,6 +36,7 @@ export default function OrdersPage() {
           style={{
             textAlign: "center",
             marginTop: "80px",
+            color:'black',
           }}
         >
           <h2>No Orders Yet 😔</h2>

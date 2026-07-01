@@ -60,9 +60,7 @@ export default function PaymentPage() {
         padding: "20px",
       }}
     >
-      <h1 style={{ color: "#00C853" }}>
-        💳 Payment
-      </h1>
+      <h1 style={{ color: "#00C853" }}>💳 Payment</h1>
 
       <div
         style={{
@@ -70,6 +68,7 @@ export default function PaymentPage() {
           padding: "20px",
           borderRadius: "15px",
           marginTop: "20px",
+          color: "black",
         }}
       >
         <h3>Select Payment Method</h3>
@@ -83,9 +82,7 @@ export default function PaymentPage() {
           <input
             type="radio"
             checked={paymentMethod === "COD"}
-            onChange={() =>
-              setPaymentMethod("COD")
-            }
+            onChange={() => setPaymentMethod("COD")}
           />
           Cash on Delivery
         </label>
@@ -94,14 +91,13 @@ export default function PaymentPage() {
           style={{
             display: "block",
             marginTop: "10px",
+            color: "black",
           }}
         >
           <input
             type="radio"
             checked={paymentMethod === "UPI"}
-            onChange={() =>
-              setPaymentMethod("UPI")
-            }
+            onChange={() => setPaymentMethod("UPI")}
           />
           UPI
         </label>
@@ -115,9 +111,7 @@ export default function PaymentPage() {
           <input
             type="radio"
             checked={paymentMethod === "Card"}
-            onChange={() =>
-              setPaymentMethod("Card")
-            }
+            onChange={() => setPaymentMethod("Card")}
           />
           Debit / Credit Card
         </label>
@@ -129,13 +123,12 @@ export default function PaymentPage() {
           padding: "20px",
           borderRadius: "15px",
           marginTop: "20px",
+          color: "black",
         }}
       >
         <h2>Total Amount</h2>
 
-        <h1 style={{ color: "#00C853" }}>
-          ₹{total}
-        </h1>
+        <h1 style={{ color: "#00C853" }}>₹{total}</h1>
       </div>
 
       <button

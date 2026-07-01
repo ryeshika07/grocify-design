@@ -68,7 +68,9 @@ export default function Login() {
           boxShadow: "0 5px 20px rgba(0,0,0,0.1)",
         }}
       >
-        <h2 style={{ textAlign: "center", marginBottom: "20px" }}>
+        <h2
+          style={{ textAlign: "center", marginBottom: "20px", color: "black" }}
+        >
           Login to Grocify
         </h2>
 
@@ -78,6 +80,7 @@ export default function Login() {
           onChange={(e) => setEmail(e.target.value)}
           style={{
             width: "100%",
+            color: "black",
             padding: "10px",
             marginBottom: "15px",
             border: "1px solid #ccc",
